@@ -1,0 +1,43 @@
+# Build output
+build/
+out/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+
+# NuGet packages (restored via CMake)
+packages/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.slnx
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.vcxproj
+*.vcxproj.filters
+*.dir/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temp
+*.tmp
+*.log
+
+# Large media assets (provide your own)
+www/*.mp3
+www/*.mp4
+www/*.jpg
+www/*.png
+www/*.webm
